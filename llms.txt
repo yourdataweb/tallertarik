@@ -1,6 +1,6 @@
 # Taller Tarik
 
-> Taller a Carrer dels Estudis, 13, Vilanova i la Geltrú. Taller Tarik, amb atenció directa i telèfon de contacte.
+> Taller a Carrer dels Estudis, 13, , Vilanova i la Geltrú. Taller Tarik, amb atenció directa i telèfon de contacte.
 
 Taller · Vilanova i la Geltrú.
 
@@ -47,11 +47,11 @@ Trucar, explicar què cal i acordar quan es fa.
 
 ## Languages
 
-- [Català](https://tallertarik.vilanovailageltru.info/) — default
-- [Español](https://tallertarik.vilanovailageltru.info/es/)
-- [English](https://tallertarik.vilanovailageltru.info/en/)
+- [Català](https://taller-tarik.vilanovailageltru.info/) — default
+- [Español](https://taller-tarik.vilanovailageltru.info/es/)
+- [English](https://taller-tarik.vilanovailageltru.info/en/)
 
 ## Canonical
 
-- Home: https://tallertarik.vilanovailageltru.info
-- Sitemap: https://tallertarik.vilanovailageltru.info/sitemap.xml
+- Home: https://taller-tarik.vilanovailageltru.info
+- Sitemap: https://taller-tarik.vilanovailageltru.info/sitemap.xml

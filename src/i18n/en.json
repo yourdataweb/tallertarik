@@ -4,7 +4,7 @@
   "ogLocale": "en_GB",
   "pathPrefix": "../",
   "countryName": "Spain",
-  "brand_sub": "Taller · Vilanova i la Geltrú",
+  "brand_sub": "Workshop · Vilanova i la Geltrú",
   "nav": {
     "s1": "The workshop",
     "s2": "What we do",
@@ -17,31 +17,31 @@
   },
   "hero": {
     "eyebrow": "Carrer dels Estudis, 13 · Vilanova i la Geltrú",
-    "title": "Taller Tarik, taller a Vilanova",
-    "subtitle": "Taller Tarik és taller a Carrer dels Estudis, 13, a Vilanova i la Geltrú. Atenció directa, sense intermediaris.",
+    "title": "Taller Tarik, workshop in Vilanova",
+    "subtitle": "Taller Tarik is a workshop at Carrer dels Estudis, 13, , in Vilanova i la Geltrú. Direct service, no middlemen.",
     "ctaPrimary": "Call the workshop",
     "ctaSecondary": "Get directions",
-    "fact1": "Taller a Vilanova i la Geltrú",
-    "fact2": "Atenció directa",
-    "fact3": "Telèfon de contacte",
+    "fact1": "Workshop in Vilanova i la Geltrú",
+    "fact2": "Direct service",
+    "fact3": "Contact phone",
     "viewOnGoogle": "See the Google listing",
-    "photoAlt": "Interior de taller Taller Tarik",
+    "photoAlt": "Inside Taller Tarik",
     "photoCredit": "Photo"
   },
   "about": {
     "eyebrow": "The shop",
     "title": "A workshop that explains what is wrong",
     "lead": "General mechanics and repairs, with the quote given before work starts and an explanation that makes sense.",
-    "body1": "El que es fa aquí es fa amb qui ho necessita al davant: s'escolta què cal, es diu què es pot fer i es treballa amb el temps que necessita cada cas.",
-    "body2": "Els clients en destaquen el tracte i la claredat. Taller Tarik treballa a Vilanova i la Geltrú i a la comarca del Garraf.",
-    "fact1Label": "On som",
+    "body1": "What is done here is done with the person who needs it in front of you: we listen to what is needed, say what can be done and work at the pace each case requires.",
+    "body2": "Customers single out the service and the clarity. Taller Tarik works in Vilanova i la Geltrú and across the Garraf region.",
+    "fact1Label": "Where we are",
     "fact1Value": "Carrer dels Estudis",
-    "fact2Label": "Servei",
-    "fact2Value": "A Vilanova i la comarca",
-    "fact3Label": "Contacte",
-    "fact3Value": "Directe",
-    "fact4Label": "Feina",
-    "fact4Value": "Amb pressupost previ",
+    "fact2Label": "Service",
+    "fact2Value": "In Vilanova and the region",
+    "fact3Label": "Contact",
+    "fact3Value": "Direct",
+    "fact4Label": "Work",
+    "fact4Value": "With a quote upfront",
     "illustrationAlt": "Illustration of a workshop with a bench, tools and a toolbox"
   },
   "features": {
@@ -78,7 +78,7 @@
   "menu": {
     "eyebrow": "How we work",
     "title": "Four steps, no surprises",
-    "lead": "Trucar, explicar què cal i acordar quan es fa.",
+    "lead": "Call, explain what is needed and agree when it happens.",
     "note": "If it is urgent, say so when you call: it can be prioritised.",
     "items": {
       "s1": {
@@ -101,13 +101,13 @@
   },
   "aside": {
     "eyebrow": "Why us",
-    "title": "El criteri és el servei",
-    "text": "La diferència entre un servei i un bon servei és el criteri: saber què convé a cada cas i dir-ho clarament, sense vendre més del que cal.",
+    "title": "Judgement is the service",
+    "text": "The difference between service and good service is judgement: knowing what suits each case and saying it plainly, without selling more than is needed.",
     "note": "If the car is making an odd noise, do not wait for it to become a big repair.",
-    "chip1": "Atenció directa",
-    "chip2": "Pressupost clar",
-    "chip3": "Feina acabada",
-    "chip4": "Seguiment"
+    "chip1": "Direct service",
+    "chip2": "Clear quote",
+    "chip3": "Finished work",
+    "chip4": "Follow-up"
   },
   "reviews": {
     "eyebrow": "Reviews",
@@ -119,21 +119,21 @@
     "readAll": "Read all reviews",
     "items": {
       "r1": {
-        "text": "Tracte excel·lent i feina ben feta.",
-        "author": "Client de Google",
-        "meta": "Fa un any",
+        "text": "Excellent service and a job well done.",
+        "author": "Google reviewer",
+        "meta": "A year ago",
         "stars": "5"
       },
       "r2": {
-        "text": "Sempre que hi he anat m'han atès bé i m'han resolt el que necessitava.",
-        "author": "Client de Google",
-        "meta": "Fa un any",
+        "text": "Every time I have been, they have looked after me and sorted what I needed.",
+        "author": "Google reviewer",
+        "meta": "A year ago",
         "stars": "5"
       },
       "r3": {
-        "text": "Un lloc de confiança, recomanable.",
-        "author": "Client de Google",
-        "meta": "Fa un any",
+        "text": "A place you can trust, recommended.",
+        "author": "Google reviewer",
+        "meta": "A year ago",
         "stars": "5"
       }
     }
@@ -154,7 +154,7 @@
     "whatsappCta": "Message on WhatsApp"
   },
   "footer": {
-    "tagline": "Taller a Carrer dels Estudis, 13, Vilanova i la Geltrú.",
+    "tagline": "Workshop at Carrer dels Estudis, 13, , Vilanova i la Geltrú.",
     "navTitle": "Sections",
     "contactTitle": "Contact",
     "legalTitle": "Information",
@@ -162,12 +162,12 @@
     "legal": "This site only uses analytics cookies, and only if you accept them. No advertising, no visitor profiles."
   },
   "meta": {
-    "title": "Taller Tarik · Taller Tarik, taller a Vilanova · Vilanova i la Geltrú",
-    "description": "Taller a Carrer dels Estudis, 13, Vilanova i la Geltrú. Taller Tarik, amb atenció directa i telèfon de contacte.",
-    "ogAlt": "Taller Tarik, taller a Vilanova i la Geltrú"
+    "title": "Taller Tarik · Taller Tarik, workshop in Vilanova · Vilanova i la Geltrú",
+    "description": "Workshop at Carrer dels Estudis, 13, , Vilanova i la Geltrú. Taller Tarik, with direct service and a contact phone.",
+    "ogAlt": "Taller Tarik, workshop in Vilanova i la Geltrú"
   },
   "brand": {
-    "sub": "Taller · Vilanova i la Geltrú"
+    "sub": "Workshop · Vilanova i la Geltrú"
   },
   "cookies": {
     "policy": "Cookies",
@@ -188,7 +188,7 @@
     "priceNowLabel": "With us",
     "priceNow": "€120",
     "priceNowNote": "a year + VAT",
-    "priceEquiv": "That is €10 a month, all included.",
+    "priceEquiv": "",
     "features": [
       "Three languages: Catalan, Spanish and English",
       "Ready for Google and for AI assistants",
@@ -206,6 +206,6 @@
     "pill": "What is this website?",
     "foot": "Secure payment. {terms}. If you do not want it, we take it down when the period ends at no cost.",
     "termsLabel": "Terms",
-    "termsHref": "https://static-websites.datarellie.com/conditions.html"
+    "termsHref": "https://websites.datarellie.com/conditions.html"
   }
 }
